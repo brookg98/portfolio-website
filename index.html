@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bruck Gebremeskel — Full-Stack Developer & Technical Expert</title>
+  <meta name="description" content="Full-Stack Developer & Technical Expert specializing in ERP systems, React, Python, and AI integration. Based in Addis Ababa, Ethiopia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">BG<span class="accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="admin.html" class="nav-admin-link" title="Admin">⚙</a></li>
+      </ul>
+      <a href="assets/docs/bruck-cv.pdf" download class="btn-cv-nav">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Download CV
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/docs/bruck-cv.pdf" download>Download CV</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="status-dot"></span>
+        <span>Available for opportunities</span>
+      </div>
+      <h1 class="hero-name">
+        Bruck<br />
+        <span class="hero-name-accent">Gebremeskel</span><span class="cursor">_</span>
+      </h1>
+      <p class="hero-role">Full-Stack Developer <span class="divider">·</span> Technical Expert <span class="divider">·</span> Researcher</p>
+      <p class="hero-bio">
+        I build ERP systems, web applications, and data-driven solutions.<br class="desktop-only"/>
+        BSc Computer Science · Addis Ababa University · 2024
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">Get in Touch</a>
+        <a href="assets/docs/bruck-cv.pdf" download class="btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3</span><span class="stat-label">Organizations</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">// 01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-heading">Building systems that<br /><span class="accent-text">actually work.</span></h2>
+          <p>I'm a Computer Science graduate from Addis Ababa University with hands-on experience across full-stack web development, ERP systems, AI integration, and research. Currently, I work as a Researcher at CEIC where I focus on bid hunting, technical proposal writing, and CV preparation.</p>
+          <p>At Squared Technology, I design and build production-grade ERP and web solutions, integrate biometric hardware (fingerprint & RFID), and support AI and computer vision projects. I care about writing clean, efficient code and delivering systems that solve real problems.</p>
+          <div class="about-links">
+            <a href="https://github.com/brookg98" target="_blank" rel="noopener" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              github.com/brookg98
+            </a>
+            <a href="mailto:brookg987654@gmail.com" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              brookg987654@gmail.com
+            </a>
+            <a href="tel:+251909678265" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .22h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.09A16 16 0 0015.91 17.9l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              +251 909 678 265
+            </a>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-inner">
+            <div class="about-card-row">
+              <span class="card-label">Current Role</span>
+              <span class="card-value">Researcher @ CEIC</span>
+            </div>
+            <div class="about-card-row">
+              <span class="card-label">Also Working At</span>
+              <span class="card-value">Squared Technology</span>
+            </div>
+            <div class="about-card-row">
+              <span class="card-label">Education</span>
+              <span class="card-value">BSc CS · AAU · 2024</span>
+            </div>
+            <div class="about-card-row">
+              <span class="card-label">Location</span>
+              <span class="card-value">Addis Ababa, Ethiopia</span>
+            </div>
+            <div class="about-card-row">
+              <span class="card-label">Focus Areas</span>
+              <span class="card-value">ERP · AI · Web Dev · Research</span>
+            </div>
+            <div class="about-card-row">
+              <span class="card-label">Exit Exam</span>
+              <span class="card-value accent-text">64.00% · Feb 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label">// 02 — Experience</div>
+      <h2 class="section-heading">Where I've <span class="accent-text">worked.</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-meta">
+            <span class="timeline-date">2024 — Present</span>
+            <span class="timeline-type research">Research</span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <h3>Researcher</h3>
+              <span class="timeline-org">CEIC</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Bid hunting and opportunity identification for technical tenders</li>
+              <li>Technical proposal writing for competitive submissions</li>
+              <li>Professional CV preparation and documentation support</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Technical Writing</span><span>Research</span><span>Proposal Development</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-meta">
+            <span class="timeline-date">Apr 2024 — Present</span>
+            <span class="timeline-type dev">Development</span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <h3>Technical Expert & Web Developer</h3>
+              <span class="timeline-org">Squared Technology Trading PLC</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Designed and developed ERP and web solutions using React, Tailwind, and Python</li>
+              <li>Built and integrated fingerprint and RFID-based systems for client projects</li>
+              <li>Collaborated with teams to deploy efficient and secure production systems</li>
+              <li>Supported AI and computer vision projects and backend integrations</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>React</span><span>Python</span><span>Tailwind</span><span>ERP</span><span>RFID</span><span>AI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-meta">
+            <span class="timeline-date">Feb 2023 — Feb 2024</span>
+            <span class="timeline-type data">Data</span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <h3>Data Encoder</h3>
+              <span class="timeline-org">EduHub</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Encoded educational courses into responsive web interfaces using HTML and Bootstrap</li>
+              <li>Conducted quality assurance on content layouts and data consistency</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>HTML</span><span>Bootstrap</span><span>QA</span><span>Data Entry</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos>
+          <div class="timeline-meta">
+            <span class="timeline-date">Oct 2020 — Dec 2023</span>
+            <span class="timeline-type volunteer">Volunteer</span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <h3>Volunteer — Sponsorship Dept.</h3>
+              <span class="timeline-org">SOS Children's Villages Ethiopia</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Conducted surveys and data collection using Kobo Collect for community outreach</li>
+              <li>Handled data entry, file organization, and reporting for project teams</li>
+              <li>Awarded Certificate of Appreciation twice (2022 & 2024) for outstanding dedication</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Kobo Collect</span><span>Data Collection</span><span>Reporting</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">// 03 — Skills</div>
+      <h2 class="section-heading">What I <span class="accent-text">work with.</span></h2>
+      <div class="skills-bento">
+        <div class="bento-card bento-wide" data-aos>
+          <div class="bento-label">Languages</div>
+          <div class="skill-pills">
+            <span class="pill pill-primary">Python</span>
+            <span class="pill pill-primary">JavaScript</span>
+            <span class="pill">C++</span>
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+          </div>
+        </div>
+        <div class="bento-card" data-aos>
+          <div class="bento-label">Frontend</div>
+          <div class="skill-pills">
+            <span class="pill pill-secondary">React</span>
+            <span class="pill">Tailwind CSS</span>
+            <span class="pill">Bootstrap</span>
+          </div>
+        </div>
+        <div class="bento-card" data-aos>
+          <div class="bento-label">Systems & Tools</div>
+          <div class="skill-pills">
+            <span class="pill pill-secondary">ERP Systems</span>
+            <span class="pill">RFID</span>
+            <span class="pill">Fingerprint Integration</span>
+            <span class="pill">Git</span>
+          </div>
+        </div>
+        <div class="bento-card" data-aos>
+          <div class="bento-label">Data & Research</div>
+          <div class="skill-pills">
+            <span class="pill">Kobo Collect</span>
+            <span class="pill">MS Excel</span>
+            <span class="pill">Data Analysis</span>
+            <span class="pill pill-secondary">Proposal Writing</span>
+          </div>
+        </div>
+        <div class="bento-card" data-aos>
+          <div class="bento-label">Areas of Focus</div>
+          <div class="skill-pills">
+            <span class="pill pill-primary">AI / Computer Vision</span>
+            <span class="pill">Web Development</span>
+            <span class="pill">Backend Integration</span>
+            <span class="pill">Technical Research</span>
+          </div>
+        </div>
+        <div class="bento-card bento-highlight" data-aos>
+          <div class="bento-label">Education</div>
+          <div class="edu-block">
+            <div class="edu-degree">BSc Computer Science</div>
+            <div class="edu-school">Addis Ababa University</div>
+            <div class="edu-meta">College of Natural &amp; Computational Sciences · Feb 2024</div>
+            <div class="edu-score">Exit Exam: <strong>64.00%</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section id="credentials">
+    <div class="container">
+      <div class="section-label">// 04 — Credentials</div>
+      <h2 class="section-heading">Certificates &amp; <span class="accent-text">Achievements.</span></h2>
+      <div class="credentials-grid" id="credentialsGrid">
+        <!-- Static credentials -->
+        <div class="cred-card" data-aos>
+          <div class="cred-icon cred-icon-degree">🎓</div>
+          <div class="cred-body">
+            <div class="cred-issuer">Addis Ababa University</div>
+            <div class="cred-title">BSc Computer Science</div>
+            <div class="cred-date">February 2024</div>
+          </div>
+          <div class="cred-badge">Degree</div>
+        </div>
+        <div class="cred-card" data-aos>
+          <div class="cred-icon cred-icon-cert">📊</div>
+          <div class="cred-body">
+            <div class="cred-issuer">Udacity</div>
+            <div class="cred-title">Data Analysis Fundamentals</div>
+            <div class="cred-date">September 2024</div>
+          </div>
+          <div class="cred-badge">Nanodegree</div>
+        </div>
+        <div class="cred-card" data-aos>
+          <div class="cred-icon cred-icon-vol">🤝</div>
+          <div class="cred-body">
+            <div class="cred-issuer">SOS Children's Villages Ethiopia</div>
+            <div class="cred-title">Certificate of Appreciation</div>
+            <div class="cred-date">February 2022</div>
+          </div>
+          <div class="cred-badge">Volunteer</div>
+        </div>
+        <div class="cred-card" data-aos>
+          <div class="cred-icon cred-icon-vol">🤝</div>
+          <div class="cred-body">
+            <div class="cred-issuer">SOS Children's Villages Ethiopia</div>
+            <div class="cred-title">Certificate of Appreciation</div>
+            <div class="cred-date">March 2024</div>
+          </div>
+          <div class="cred-badge">Volunteer</div>
+        </div>
+      </div>
+      <!-- Dynamic credentials from admin will appear here -->
+      <div class="credentials-dynamic" id="credentialsDynamic"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">// 05 — Contact</div>
+      <h2 class="section-heading">Let's <span class="accent-text">connect.</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">Whether you're hiring, collaborating, or just want to say hello — my inbox is open.</p>
+          <div class="contact-links">
+            <a href="mailto:brookg987654@gmail.com" class="contact-card">
+              <div class="contact-card-icon">✉</div>
+              <div>
+                <div class="contact-card-label">Email</div>
+                <div class="contact-card-value">brookg987654@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:+251909678265" class="contact-card">
+              <div class="contact-card-icon">📞</div>
+              <div>
+                <div class="contact-card-label">Phone</div>
+                <div class="contact-card-value">+251 909 678 265</div>
+              </div>
+            </a>
+            <a href="https://github.com/brookg98" target="_blank" rel="noopener" class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </div>
+              <div>
+                <div class="contact-card-label">GitHub</div>
+                <div class="contact-card-value">github.com/brookg98</div>
+              </div>
+            </a>
+          </div>
+          <a href="assets/docs/bruck-cv.pdf" download class="btn-primary btn-download-big">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Full CV (PDF)
+          </a>
+        </div>
+        <div class="contact-form-wrap">
+          <form id="contactForm" class="contact-form" onsubmit="handleContact(event)">
+            <div class="form-group">
+              <label for="cName">Your Name</label>
+              <input type="text" id="cName" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Your Email</label>
+              <input type="email" id="cEmail" placeholder="you@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="cMsg">Message</label>
+              <textarea id="cMsg" rows="5" placeholder="I'd like to discuss..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Send Message</button>
+            <div id="formMsg" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">BG<span class="accent">.</span></div>
+      <p class="footer-copy">© 2025 Bruck Gebremeskel · Built with intention.</p>
+      <a href="assets/docs/bruck-cv.pdf" download class="footer-cv-link">CV ↓</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
