@@ -3,7 +3,7 @@
    Admin dashboard logic: login, credentials CRUD, tabs
    ============================================================ */
 
-const ADMIN_PASSWORD = 'bruck2024'; // ← CHANGE THIS before deploying!
+const ADMIN_PASSWORD = '#noworries'; // ← CHANGE THIS before deploying!
 const STORAGE_KEY = 'bg_credentials';
 
 // ── Login ──────────────────────────────────────────────────
